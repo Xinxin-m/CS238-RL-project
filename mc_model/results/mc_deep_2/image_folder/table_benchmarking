@@ -1,6 +1,0 @@
-strategy           mean reward    std reward    reward per action    reward per second
----------------  -------------  ------------  -------------------  -------------------
-constant (d=1)          0.059      0.0860755             0.00059              0.00059
-random                 -0.0171     0.10605              -0.000171            -0.000171
-DDQN (best run)         0.007      0.0245153             7e-05                7e-05
-DDQN (mean)             0          0                     0                    0
