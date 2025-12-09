@@ -14,8 +14,8 @@ venv/
 # Projects to exclude
 simple_model/
 
-# Large/model artifacts
-mc_model/results/**/model_folder/
+# Large/model artifacts and results
+mc_model/results/
 
 # Docs to skip
 README.md
@@ -23,4 +23,4 @@ README.md
 # OS noise
 .DS_Store
 Thumbs.db
-
+.gitignore
