@@ -1,0 +1,6 @@
+strategy                 mean reward    std reward
+---------------------  -------------  ------------
+constant (d=1)              1.79667        9.59107
+random                     -0.403333       7.03188
+Q_learning (best run)      -0.553333       6.87317
+Q_learning (average)       -0.826667       6.73374

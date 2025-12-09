@@ -1,0 +1,26 @@
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.Python
+.ipynb_checkpoints/
+
+# Virtual environments
+rl-venv/
+venv/
+.venv/
+
+# Projects to exclude
+simple_model/
+
+# Large/model artifacts
+mc_model/results/**/model_folder/
+
+# Docs to skip
+README.md
+
+# OS noise
+.DS_Store
+Thumbs.db
+
